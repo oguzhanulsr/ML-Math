@@ -1,0 +1,16 @@
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\bin\Debug\net8.0-windows\MiniMathImageML.exe
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\bin\Debug\net8.0-windows\MiniMathImageML.deps.json
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\bin\Debug\net8.0-windows\MiniMathImageML.runtimeconfig.json
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\bin\Debug\net8.0-windows\MiniMathImageML.dll
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\bin\Debug\net8.0-windows\MiniMathImageML.pdb
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.Form1.resources
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.csproj.GenerateResource.cache
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.AssemblyInfoInputs.cache
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.AssemblyInfo.cs
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.csproj.CoreCompileInputs.cache
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.dll
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\refint\MiniMathImageML.dll
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.pdb
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\MiniMathImageML.genruntimeconfig.cache
+C:\Users\oguzh\source\repos\MiniMathImageML\MiniMathImageML\obj\Debug\net8.0-windows\ref\MiniMathImageML.dll
